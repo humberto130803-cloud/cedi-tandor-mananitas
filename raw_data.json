@@ -1,0 +1,53 @@
+{
+  "google": {
+    "name": "CEDI TANDOR MAÑANITAS",
+    "category": "Centro comercial",
+    "address": "3JR2+VPF, Panamá, Provincia de Panamá",
+    "phone": "305-5600",
+    "website": "",
+    "hours": {
+      "info": "miércoles, De 8 a.m. a 5 p.m., Copiar el horario de atención"
+    },
+    "rating": "4.8",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "Candy Torres\nLocal Guide · 25 opiniones · 23 fotos",
+        "stars": "5",
+        "text": "Son clientes, super"
+      },
+      {
+        "name": "Candy Torres\nLocal Guide · 25 opiniones · 23 fotos",
+        "stars": "5",
+        "text": "Son clientes, super"
+      },
+      {
+        "name": "Juan Carlos Sanchez\nLocal Guide · 28 opiniones · 13 fotos",
+        "stars": "5",
+        "text": "Local Guide · 28 opiniones · 13 fotos"
+      },
+      {
+        "name": "Juan Carlos Sanchez\nLocal Guide · 28 opiniones · 13 fotos",
+        "stars": "5",
+        "text": "Local Guide · 28 opiniones · 13 fotos"
+      },
+      {
+        "name": "Jose Manuel Gonzalez\n1 opinión · 1 foto",
+        "stars": "4",
+        "text": "Jose Manuel Gonzalez"
+      },
+      {
+        "name": "Jose Manuel Gonzalez\n1 opinión · 1 foto",
+        "stars": "4",
+        "text": "Jose Manuel Gonzalez"
+      }
+    ],
+    "photos_downloaded": []
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T09:31:13.662992"
+}
